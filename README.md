@@ -10,7 +10,6 @@ I'm a developer who enjoys learning, solving problems, and turning ideas into pr
 
 ## Featured project
 
-### [Hello-World](https://github.com/KawinTakudthong/Hello-World)
 
 A first project for practicing and exploring software development.
 
